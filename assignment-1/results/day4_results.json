@@ -1,0 +1,224 @@
+{
+  "student": "Sabarinath",
+  "register_number": "192524331",
+  "grid_size": "6x6 (36 junctions, 13 interior partitions)",
+  "dock_node": 0,
+  "seed": 192524331,
+  "experiments": [
+    {
+      "k": 2,
+      "initial_belief": [
+        2,
+        21
+      ],
+      "sensorless": {
+        "k": 2,
+        "strategy": "Sensorless (Conformant)",
+        "found": true,
+        "plan_length": 6,
+        "belief_states_generated": 200,
+        "belief_states_expanded": 100,
+        "observation_groups": 1,
+        "elapsed_seconds": 0.000287,
+        "sample_plan": {
+          "all": [
+            "N",
+            "N",
+            "N",
+            "W",
+            "W",
+            "W"
+          ]
+        }
+      },
+      "local_sensor": {
+        "k": 2,
+        "strategy": "Local-Sensor + Belief",
+        "found": true,
+        "plan_length": 6,
+        "belief_states_generated": 42,
+        "belief_states_expanded": 32,
+        "observation_groups": 2,
+        "elapsed_seconds": 8.6e-05,
+        "sample_plan": {
+          "Q0_deg3": [
+            "W",
+            "W"
+          ],
+          "Q3_deg3": [
+            "N",
+            "N",
+            "N",
+            "W",
+            "W",
+            "W"
+          ]
+        }
+      }
+    },
+    {
+      "k": 4,
+      "initial_belief": [
+        4,
+        7,
+        16,
+        28
+      ],
+      "sensorless": {
+        "k": 4,
+        "strategy": "Sensorless (Conformant)",
+        "found": true,
+        "plan_length": 10,
+        "belief_states_generated": 9480,
+        "belief_states_expanded": 5415,
+        "observation_groups": 1,
+        "elapsed_seconds": 0.017427,
+        "sample_plan": {
+          "all": [
+            "N",
+            "N",
+            "S",
+            "W",
+            "N",
+            "W",
+            "N",
+            "N",
+            "W",
+            "W"
+          ]
+        }
+      },
+      "local_sensor": {
+        "k": 4,
+        "strategy": "Local-Sensor + Belief",
+        "found": true,
+        "plan_length": 8,
+        "belief_states_generated": 97,
+        "belief_states_expanded": 79,
+        "observation_groups": 4,
+        "elapsed_seconds": 0.000175,
+        "sample_plan": {
+          "Q0_deg3": [
+            "W",
+            "N"
+          ],
+          "Q1_deg2": [
+            "S",
+            "W",
+            "N",
+            "W",
+            "W",
+            "W"
+          ],
+          "Q1_deg3": [
+            "W",
+            "N",
+            "N",
+            "W",
+            "W",
+            "W"
+          ],
+          "Q3_deg3": [
+            "N",
+            "N",
+            "W",
+            "N",
+            "N",
+            "W",
+            "W",
+            "W"
+          ]
+        }
+      }
+    },
+    {
+      "k": 8,
+      "initial_belief": [
+        2,
+        9,
+        11,
+        12,
+        23,
+        25,
+        31,
+        33
+      ],
+      "sensorless": {
+        "k": 8,
+        "strategy": "Sensorless (Conformant)",
+        "found": true,
+        "plan_length": 13,
+        "belief_states_generated": 333206,
+        "belief_states_expanded": 227560,
+        "observation_groups": 1,
+        "elapsed_seconds": 1.674148,
+        "sample_plan": {
+          "all": [
+            "S",
+            "N",
+            "W",
+            "W",
+            "N",
+            "E",
+            "N",
+            "W",
+            "W",
+            "N",
+            "W",
+            "W",
+            "N"
+          ]
+        }
+      },
+      "local_sensor": {
+        "k": 8,
+        "strategy": "Local-Sensor + Belief",
+        "found": true,
+        "plan_length": 11,
+        "belief_states_generated": 867,
+        "belief_states_expanded": 643,
+        "observation_groups": 5,
+        "elapsed_seconds": 0.001481,
+        "sample_plan": {
+          "Q0_deg2": [
+            "N",
+            "N"
+          ],
+          "Q0_deg3": [
+            "W",
+            "W"
+          ],
+          "Q1_deg3": [
+            "W",
+            "W",
+            "N",
+            "W",
+            "W",
+            "W"
+          ],
+          "Q2_deg3": [
+            "N",
+            "N",
+            "N",
+            "N",
+            "W",
+            "N"
+          ],
+          "Q3_deg2": [
+            "N",
+            "E",
+            "N",
+            "W",
+            "N",
+            "W",
+            "N",
+            "N",
+            "W",
+            "W",
+            "W"
+          ]
+        }
+      }
+    }
+  ]
+}
